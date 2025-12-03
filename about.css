@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.navbar {
+  background-color: black;
+  color:gray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+}
+
+.logo img {
+  width: 130px;
+  
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: gray;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar .active {
+  color: white;
+}
+
+.about-section {
+  background-color: #f5f4f0;
+  padding: 60px 80px;
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.about-image img {
+  width: 450px;
+  border-radius: 25px;
+  height: 400px;
+}
+img:hover{
+    transform: scale(1.1);
+    transition: 1s ease;
+    cursor: pointer;
+}
+.about-content {
+  max-width: 700px;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: gray;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: black;
+}
+
+
+footer {
+   position: fixed;
+ background-color: #222;
+ color: white;
+ bottom: 0;
+ width: 100%;
+ text-align: center;
+ padding: 20px;
+}
+
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-icons img {
+  width: 22px;
+  filter: brightness(0) invert(1);
+  transition: 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}

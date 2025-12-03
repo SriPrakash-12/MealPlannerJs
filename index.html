@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yum Me Recipes</title>
+  <link rel="stylesheet" href="./home.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">
+      <img src="./Logo.recipes.jpg" alt="Yum Me Recipes">
+    </div>
+    <div class="nav-item"><a href="#">Home</a></div>
+    <div class="nav-item"><a href="./About.html">About</a></div>
+    <div class="nav-item"><a href="./contact.html">Contact</a></div>
+  </div>
+
+  <section class="height">
+
+    <div class="form-container">
+      <div class="input-group">
+        <label>Enter Height (in cm)</label>
+        <input id="height" type="number" placeholder="Enter Height">
+      </div>
+
+      <div class="Weight">
+        <label>Enter Weight (in kg)</label>
+        <input id="weight" type="number" placeholder="Enter Weight">
+      </div>
+
+      <div class="input-group">
+        <label>Enter Age</label>
+        <input id="age" type="number" placeholder="Enter Age">
+      </div>
+    </div>
+
+    <div class="form-container">
+      <div class="input-group">
+        <label>Choose Gender</label>
+        <select id="gender">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Choose Activity Level</label>
+        <select id="activity">
+          <option value="light">Light</option>
+          <option value="moderate">Moderate</option>
+          <option value="active">Heavy</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="btn-container">
+      <button id="submitBtn" class="generate-btn">Generate Meals</button>
+    </div>
+
+  </section>
+
+  <!-- Results Section -->
+  <section id="results" class="px-6 py-10">
+
+      <!-- Cards Section -->
+      <div id="cards-container"></div>
+
+      <!-- Nutrients -->
+      <div id="details"></div>
+
+      <!-- Recipe Details -->
+      <div id="recipe-section"></div>
+      <div id="ingredients"></div>
+      <div id="steps"></div>
+      <div id="equipment"></div>
+
+      <!-- Loader -->
+      <div id="loader" style="display:none; text-align:center; font-size:20px; margin-top:20px;">
+        Loading...
+      </div>
+
+  </section>
+
+  <footer class="footer">
+    <p>Copyright &copy; 2025 All Rights Reserved.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
+
+
